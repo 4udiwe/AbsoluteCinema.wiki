@@ -24,7 +24,7 @@
    - Includes repositories that serve as an interface between data sources and the domain layer.
 
 ## Dependency Injection
-- The project utilizes **Hilt** for dependency injection, ensuring modular and scalable dependency management.
+- The project utilizes **Koin** for dependency injection, ensuring modular and scalable dependency management.
 
 ## Caching Strategy
 - Data is first retrieved from the **local Room database**.
@@ -59,7 +59,7 @@
    - Включает **репозитории**, которые служат интерфейсом между источниками данных и доменным слоем.
 
 ## Внедрение зависимостей
-- В проекте используется **Hilt** для внедрения зависимостей, что обеспечивает модульность и удобное управление зависимостями.
+- В проекте используется **Koin** для внедрения зависимостей, что обеспечивает модульность и удобное управление зависимостями.
 
 ## Стратегия кэширования
 - Данные сначала загружаются из **локальной базы данных Room**.
