@@ -3,17 +3,9 @@
 ## Оглавление
 
 1. [Home](https://github.com/4udiwe/AbsoluteCinema/wiki/home)
-2. [Architecture](#architecture)
-3. [Modules](#modules)
-4. [API Documentation](#api-documentation)
-5. [Database](#database)
-6. [UI/UX](#uiux)
-7. [Testing](#testing)
-8. [Deployment](#deployment)
-9. [Contributing](#contributing)
-10. [FAQ](#faq)
-11. [Changelog](#changelog)
-12. [License](#license)
-13. [Contact](#contact)
+2. [Architecture](https://github.com/4udiwe/AbsoluteCinema/wiki/architecture)
+3. [Modules](https://github.com/4udiwe/AbsoluteCinema/wiki/modules)
+4. [API Documentation](https://github.com/4udiwe/AbsoluteCinema/wiki/modules)
+5. [Database](https://github.com/4udiwe/AbsoluteCinema/wiki/database)
+6. [Contact](https://github.com/4udiwe/AbsoluteCinema/wiki/contact)
 
-![Example 1](https://assets.leetcode.com/uploads/2021/01/04/list1.jpg)
