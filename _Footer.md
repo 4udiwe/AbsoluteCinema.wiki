@@ -25,7 +25,7 @@ To create a fast and user-friendly tool for searching movies, viewing ratings, r
 - **Networking**: Retrofit
 - **Dependency Management**: Gradle
 
-------
+--
 
 # Home (RU) - AbsoluteCinema
 
