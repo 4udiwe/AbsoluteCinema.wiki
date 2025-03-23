@@ -1,1 +1,1 @@
-### Overview of the app architecture: Clean Architecture and MVVM.
+### Overview of the app architecture.
