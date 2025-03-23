@@ -41,7 +41,8 @@ AbsoluteCinema follows a modular architecture to improve maintainability, scalab
 1. **core**
    - Contains shared utilities, components, and extensions used across multiple modules.
 
----
+--- 
+
 **Описание модулей приложения (RU)**
 
 ## Обзор
