@@ -1,7 +1,7 @@
 # AbsoluteCinema Wiki
 
 ## Оглавление
-1. [Home](https://github.com/4udiwe/AbsoluteCinema/wiki
+1. [Home](#https://github.com/4udiwe/AbsoluteCinema/wiki
 2. [Architecture](#architecture)
 3. [Modules](#modules)
 4. [API Documentation](#api-documentation)
