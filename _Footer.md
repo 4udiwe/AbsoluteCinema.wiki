@@ -10,7 +10,7 @@ To create a fast and user-friendly tool for searching movies, viewing ratings, r
 
 ## Key Features
 - Search for movies by title, genre, release year, and rating.
-- View detailed movie information: description, cast, interesting facts.
+- View detailed movie information: description, cast, interesting facts etc.
 - Create and manage "Favorites" and "Watch Later" lists.
 - Leave ratings and reviews for movies.
 - Personalized recommendations based on user preferences.
@@ -37,7 +37,7 @@ To create a fast and user-friendly tool for searching movies, viewing ratings, r
 
 ## Основные возможности
 - Поиск фильмов по названию, жанру, году выпуска и рейтингу.
-- Просмотр подробной информации о фильме: описание, актерский состав, интересные факты.
+- Просмотр подробной информации о фильме: описание, актерский состав, интересные факты и т.п.
 - Создание и управление списками "Избранное" и "Буду смотреть".
 - Оставление оценок и рецензий на фильмы.
 - Персонализированные рекомендации на основе предпочтений пользователя.
