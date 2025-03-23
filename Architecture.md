@@ -27,9 +27,9 @@
 - The project utilizes **Koin** for dependency injection, ensuring modular and scalable dependency management.
 
 ## Caching Strategy
-- Data is first retrieved from the **local Room database**.
-- If no valid data is available, a **network request** is made via Retrofit.
-- The data is then **cached locally** for faster subsequent access.
+- Data is loaded from the network using Retrofit and stored in the **local Room database**.  
+- Then, the local data is displayed to the user.
+- If the user currently has no internet connection, they will see the last cached data.
 
 ---
 
