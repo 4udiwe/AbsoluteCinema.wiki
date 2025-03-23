@@ -1,6 +1,3 @@
-### Main page with project overview and key features.
-
-
 ***
 # Home (EN) - AbsoluteCinema
 
