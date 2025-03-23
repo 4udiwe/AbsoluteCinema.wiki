@@ -1,4 +1,4 @@
-### Overview of the app architecture.
+**Overview of the app architecture (EN)**
 
 ## Overview
 **AbsoluteCinema** follows a modular and scalable architecture based on Clean Architecture principles combined with the MVVM (Model-View-ViewModel) pattern. This ensures clear separation of concerns, maintainability, and testability.
@@ -30,7 +30,7 @@
 
 ---
 
-# Архитектура - AbsoluteCinema
+**Обзор архитектуры приложения (RU)**
 
 ## Обзор
 **AbsoluteCinema** использует модульную и масштабируемую архитектуру, основанную на принципах **Clean Architecture** в сочетании с паттерном **MVVM (Model-View-ViewModel)**. Это обеспечивает четкое разделение ответственности, удобство сопровождения и тестируемость.
