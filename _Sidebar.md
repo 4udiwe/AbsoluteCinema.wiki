@@ -2,7 +2,7 @@
 
 ## Оглавление
 
-1. [https://github.com/4udiwe/AbsoluteCinema/wiki](#getting-started)
+1. [getting-started](#https://github.com/4udiwe/AbsoluteCinema/wiki)
 2. [Architecture](#architecture)
 3. [Modules](#modules)
 4. [API Documentation](#api-documentation)
