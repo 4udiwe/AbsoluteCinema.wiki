@@ -1,7 +1,6 @@
 # AbsoluteCinema Wiki
 
 ## Оглавление
-![Example 1](https://assets.leetcode.com/uploads/2021/01/04/list1.jpg)
 1. [Home](https://github.com/4udiwe/AbsoluteCinema/wiki
 2. [Architecture](#architecture)
 3. [Modules](#modules)
@@ -15,3 +14,5 @@
 11. [Changelog](#changelog)
 12. [License](#license)
 13. [Contact](#contact)
+
+![Example 1](https://assets.leetcode.com/uploads/2021/01/04/list1.jpg)
