@@ -1,8 +1,8 @@
 # AbsoluteCinema Wiki
 
 ## Оглавление
-
-1. [Getting Started](getting-started)
+![Example 1](https://assets.leetcode.com/uploads/2021/01/04/list1.jpg)
+1. ![Getting Started](getting-started)
 2. [Architecture](#architecture)
 3. [Modules](#modules)
 4. [API Documentation](#api-documentation)
