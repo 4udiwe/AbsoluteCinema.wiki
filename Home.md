@@ -25,7 +25,7 @@ To create a fast and user-friendly tool for searching movies, viewing ratings, r
 
 ---
 
-# Home (RU) - AbsoluteCinema
+**Home (RU)**
 
 ## О проекте
 **AbsoluteCinema** — это мобильное приложение для Android, которое агрегирует информацию о кинофильмах и предоставляет удобные инструменты для поиска, оценки и составления списков фильмов.
