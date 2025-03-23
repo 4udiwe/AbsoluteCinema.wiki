@@ -3,6 +3,9 @@
 ## Overview
 **AbsoluteCinema** follows a modular and scalable architecture based on Clean Architecture principles combined with the MVVM (Model-View-ViewModel) pattern. This ensures clear separation of concerns, maintainability, and testability.
 
+## Architecture diagram
+![Architecture diagram](https://github.com/user-attachments/assets/dfe13103-55cb-4471-b52f-1f0743225b77)
+
 ## Architecture Layers
 1. **Presentation Layer**
    - Built using **Jetpack Compose**.
@@ -34,6 +37,9 @@
 
 ## Обзор
 **AbsoluteCinema** использует модульную и масштабируемую архитектуру, основанную на принципах **Clean Architecture** в сочетании с паттерном **MVVM (Model-View-ViewModel)**. Это обеспечивает четкое разделение ответственности, удобство сопровождения и тестируемость.
+
+## Архитектурная диаграмма
+![Architecture diagram](https://github.com/user-attachments/assets/dfe13103-55cb-4471-b52f-1f0743225b77)
 
 ## Уровни архитектуры
 1. **Слой представления (Presentation Layer)**
