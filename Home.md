@@ -1,4 +1,3 @@
-***
 # Home (EN) - AbsoluteCinema
 
 ## About the Project
