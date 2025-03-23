@@ -1,4 +1,4 @@
-# EN
+## Home (EN)
 
 ## About the Project
 **AbsoluteCinema** is a mobile application for Android that aggregates movie information and provides convenient tools for searching, rating, and managing movie lists.
