@@ -1,6 +1,4 @@
-# AbsoluteCinema Wiki
-
-## Оглавление
+## AbsoluteCinema Wiki
 
 1. [Home](https://github.com/4udiwe/AbsoluteCinema/wiki/home)
 2. [Architecture](https://github.com/4udiwe/AbsoluteCinema/wiki/architecture)
