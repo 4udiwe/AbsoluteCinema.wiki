@@ -1,4 +1,4 @@
-# Description of app modules
+**Description of app modules (EN)**
 
 ## Overview
 AbsoluteCinema follows a modular architecture to improve maintainability, scalability, and separation of concerns. The application consists of multiple modules, each responsible for a specific part of the system.
@@ -42,8 +42,7 @@ AbsoluteCinema follows a modular architecture to improve maintainability, scalab
    - Contains shared utilities, components, and extensions used across multiple modules.
 
 ---
-
-# Описание модулей приложения
+**Описание модулей приложения (RU)**
 
 ## Обзор
 AbsoluteCinema использует модульную архитектуру для улучшения сопровождаемости, масштабируемости и разделения ответственности. Приложение состоит из нескольких модулей, каждый из которых отвечает за определенный аспект системы.
