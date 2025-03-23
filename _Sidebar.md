@@ -1,12 +1,8 @@
 # AbsoluteCinema Wiki
 
 ## Оглавление
-- [Google](https://www.google.com)
-- [GitHub](https://github.com)
-- [Stack Overflow](https://stackoverflow.com)
-- [OpenAI](https://openai.com)
 
-1. [Home](https://github.com/4udiwe/AbsoluteCinema/wiki)
+1. [Home](https://github.com/4udiwe/AbsoluteCinema/wiki/home)
 2. [Architecture](#architecture)
 3. [Modules](#modules)
 4. [API Documentation](#api-documentation)
